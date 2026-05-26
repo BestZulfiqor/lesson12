@@ -1,0 +1,45 @@
+info:
+  name: send-from-firbase
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: https://fcm.googleapis.com/v1/projects/farmoish-mobile/messages:send
+  headers:
+    - name: Authorization
+      value: Bearer BDGcqH0ZW61MrtmsVw4j5wnAkV77LGBPtFzeS8Mzys7I10BCJd-mSZ4QlXWsEZX-sdYtWdnutEoNMn47q1xlwc0
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "message":{
+          "token":"ehstfR7kQii4IYn1-rrZD8:APA91bGlBuni91CSI4Of0EpiADPJH7MQ7ObwH3OOgFM9nGtxEgFL2HAgk6WpajiNjJJ9mk2ElljrfvvIns_jk0ZL-Je_2T65TLlgwrSANtjVp14y-Uc2BwY",
+          "notification":{
+            "title":"FCM Message",
+            "body":"This is an FCM notification message!"
+          }
+        }
+      }
+  auth:
+    type: oauth2
+    flow: authorization_code
+    authorizationUrl: https://accounts.google.com/o/oauth2/v2/auth
+    accessTokenUrl: https://oauth2.googleapis.com/token
+    credentials:
+      clientId: 291491829148-jpj521h8p3gnrv0lf4882kullsjgf3jg.apps.googleusercontent.com
+      placement: basic_auth_header
+    scope: https://www.googleapis.com/auth/firebase.messaging
+    pkce:
+      disabled: true
+    tokenConfig:
+      placement: {}
+      source: access_token
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

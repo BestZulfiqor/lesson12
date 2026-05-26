@@ -1,0 +1,28 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Printer"
+  headers:
+    - name: x-api-key
+      value: A6MgefE/knZ07inpyiGmQIrc7/QROC2ApfPOCKnTMWAmyFwdB5CmBXjGDbgcBSag
+  body:
+    type: json
+    data: "{\r
+
+      \  \"name\": \"Canon LBP2900\",\r
+
+      \  \"number\": \"2\",\r
+
+      \  \"storagePointId\": 10\r
+
+      }"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

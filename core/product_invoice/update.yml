@@ -1,0 +1,1015 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: https://api.farmoish.tj/api/v1/ProductInvoice/1
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  params:
+    - name: Id
+      value: "1"
+      type: query
+      disabled: true
+    - name: FromStatusId
+      value: "1"
+      type: query
+      disabled: true
+    - name: ToStatusId
+      value: "1"
+      type: query
+      disabled: true
+    - name: FromDate
+      value: "1"
+      type: query
+      disabled: true
+    - name: ToDate
+      value: "1"
+      type: query
+      disabled: true
+  body:
+    type: json
+    data: |-
+      {
+        "id": 0,
+        "statusId": 0,
+        "status": {
+          "id": 0,
+          "name": "string",
+          "description": "string",
+          "key": "string",
+          "colorHex": "string"
+        },
+        "fromStatusId": 0,
+        "fromStatus": {
+          "id": 0,
+          "name": "string",
+          "description": "string",
+          "key": "string",
+          "colorHex": "string"
+        },
+        "toStatusId": 0,
+        "toStatus": {
+          "id": 0,
+          "name": "string",
+          "description": "string",
+          "key": "string",
+          "colorHex": "string"
+        },
+        "processedQuantity": 0,
+        "quantity": 0,
+        "cost": {
+          "totalWeight": 0,
+          "totalCube": 0,
+          "totalCost": 0,
+          "totalCostInUsd": 0,
+          "usd": 0
+        },
+        "fromDate": "2026-05-19T05:27:54.947Z",
+        "toDate": "2026-05-19T05:27:54.947Z",
+        "notes": "string",
+        "additionalData": "string",
+        "items": [
+          {
+            "id": 0,
+            "productInvoiceId": 0,
+            "productInvoice": "string",
+            "productId": 0,
+            "product": {
+              "id": 0,
+              "trackNumber": "string",
+              "clientId": 0,
+              "client": {
+                "id": 0,
+                "firstName": "string",
+                "middleName": "string",
+                "lastName": "string",
+                "name": "string",
+                "nameShort": "string",
+                "nameFallback": "string",
+                "color": "string",
+                "email": "string",
+                "phoneNumber": "string",
+                "isEmailConfirmed": true,
+                "isPhoneNumberConfirmed": true,
+                "password": "string",
+                "timeZoneFromUtc": 0,
+                "typeId": 0,
+                "type": {
+                  "id": 0,
+                  "key": "string",
+                  "name": "string"
+                },
+                "locationId": 0,
+                "location": {
+                  "id": 0,
+                  "name": "string",
+                  "latitude": 0,
+                  "longitude": 0,
+                  "parentId": 0,
+                  "parent": "string",
+                  "structureId": 0,
+                  "structure": {
+                    "id": 0,
+                    "name": "string",
+                    "key": "string",
+                    "level": 0
+                  },
+                  "children": [
+                    "string"
+                  ]
+                },
+                "pickupPointId": 0,
+                "pickupPoint": {
+                  "name": "string",
+                  "address": "string",
+                  "locationId": 0,
+                  "location": {
+                    "name": "string",
+                    "latitude": 0,
+                    "longitude": 0,
+                    "parentId": 0,
+                    "parent": "string",
+                    "structureId": 0,
+                    "structure": {
+                      "key": "string",
+                      "level": 0,
+                      "translations": [
+                        {
+                          "name": "string",
+                          "baseEntityId": 0,
+                          "cultureKey": "string",
+                          "id": 0,
+                          "events": [
+                            {
+                              "runsAt": 0
+                            }
+                          ],
+                          "actionType": 0
+                        }
+                      ],
+                      "content": {
+                        "name": "string",
+                        "baseEntityId": 0,
+                        "cultureKey": "string",
+                        "id": 0,
+                        "events": [
+                          {
+                            "runsAt": 0
+                          }
+                        ],
+                        "actionType": 0
+                      },
+                      "id": 0,
+                      "events": [
+                        {
+                          "runsAt": 0
+                        }
+                      ],
+                      "actionType": 0
+                    },
+                    "children": [
+                      "string"
+                    ],
+                    "dateUpdated": "2026-05-19T05:27:54.947Z",
+                    "isDeleted": true,
+                    "dateDeletedAt": "2026-05-19T05:27:54.947Z",
+                    "dateCreated": "2026-05-19T05:27:54.947Z",
+                    "id": 0,
+                    "events": [
+                      {
+                        "runsAt": 0
+                      }
+                    ],
+                    "actionType": 0
+                  },
+                  "mapNameLocation": "string",
+                  "level": 0,
+                  "typeId": 0,
+                  "priceList": "string",
+                  "partnerPriceList": "string",
+                  "type": {
+                    "key": "string",
+                    "translations": [
+                      {
+                        "name": "string",
+                        "baseEntityId": 0,
+                        "cultureKey": "string",
+                        "id": 0,
+                        "events": [
+                          {
+                            "runsAt": 0
+                          }
+                        ],
+                        "actionType": 0
+                      }
+                    ],
+                    "content": {
+                      "name": "string",
+                      "baseEntityId": 0,
+                      "cultureKey": "string",
+                      "id": 0,
+                      "events": [
+                        {
+                          "runsAt": 0
+                        }
+                      ],
+                      "actionType": 0
+                    },
+                    "id": 0,
+                    "events": [
+                      {
+                        "runsAt": 0
+                      }
+                    ],
+                    "actionType": 0
+                  },
+                  "latitude": 90,
+                  "longitude": 180,
+                  "timeStartWork": "string",
+                  "timeEndWork": "string",
+                  "key": "string",
+                  "phoneNumber": "string",
+                  "dateUpdated": "2026-05-19T05:27:54.947Z",
+                  "isDeleted": true,
+                  "dateDeletedAt": "2026-05-19T05:27:54.947Z",
+                  "dateCreated": "2026-05-19T05:27:54.947Z",
+                  "id": 0,
+                  "events": [
+                    {
+                      "runsAt": 0
+                    }
+                  ],
+                  "actionType": 0
+                },
+                "avatar": {
+                  "id": 0,
+                  "userId": 0,
+                  "imageId": 0,
+                  "image": {
+                    "id": 0,
+                    "url": "string",
+                    "fileName": "string",
+                    "length": 0,
+                    "type": 0,
+                    "userId": 0,
+                    "clientId": 0
+                  }
+                },
+                "contact": {
+                  "id": 0,
+                  "name": "string",
+                  "key": "string",
+                  "value": "string",
+                  "deepLinkKey": "string",
+                  "deepLink": "string",
+                  "uriLink": "string"
+                },
+                "currentCultureKey": "string",
+                "dateLastOnline": "2026-05-19T05:27:54.947Z",
+                "userCode": "string"
+              },
+              "statusId": 0,
+              "status": {
+                "id": 0,
+                "name": "string",
+                "description": "string",
+                "key": "string",
+                "colorHex": "string"
+              },
+              "storagePointId": 0,
+              "storagePoint": {
+                "id": 0,
+                "name": "string",
+                "address": "string",
+                "locationId": 0,
+                "location": {
+                  "id": 0,
+                  "name": "string",
+                  "latitude": 0,
+                  "longitude": 0,
+                  "parentId": 0,
+                  "parent": "string",
+                  "structureId": 0,
+                  "structure": {
+                    "id": 0,
+                    "name": "string",
+                    "key": "string",
+                    "level": 0
+                  },
+                  "children": [
+                    "string"
+                  ]
+                },
+                "mapNameLocation": "string",
+                "typeId": 0,
+                "level": 0,
+                "priceList": "string",
+                "partnerPriceList": "string",
+                "latitude": 0,
+                "longitude": 0,
+                "timeStartWork": "string",
+                "timeEndWork": "string",
+                "key": "string",
+                "phoneNumber": "string",
+                "type": {
+                  "id": 0,
+                  "name": "string",
+                  "key": "string"
+                }
+              },
+              "typeId": 0,
+              "type": {
+                "id": 0,
+                "key": "string",
+                "name": "string"
+              },
+              "quantity": 0,
+              "weight": 0,
+              "aSide": 0,
+              "bSide": 0,
+              "cSide": 0,
+              "cube": 0,
+              "cost": {
+                "totalWeight": 0,
+                "totalCube": 0,
+                "totalCost": 0,
+                "totalCostInUsd": 0,
+                "usd": 0
+              },
+              "dateCreated": "2026-05-19T05:27:54.947Z",
+              "createdByUserId": 0,
+              "createdByUser": {
+                "id": 0,
+                "firstName": "string",
+                "middleName": "string",
+                "lastName": "string",
+                "name": "string",
+                "nameShort": "string",
+                "nameFallback": "string",
+                "color": "string",
+                "phoneNumber": "string",
+                "email": "string",
+                "isEmailConfirmed": true,
+                "isPhoneNumberConfirmed": true,
+                "isTwoFactorEnabled": true,
+                "isPasswordConfirmed": true,
+                "password": "string",
+                "timeZoneFromUtc": 0,
+                "locationId": 0,
+                "location": {
+                  "id": 0,
+                  "name": "string",
+                  "latitude": 0,
+                  "longitude": 0,
+                  "parentId": 0,
+                  "parent": "string",
+                  "structureId": 0,
+                  "structure": {
+                    "id": 0,
+                    "name": "string",
+                    "key": "string",
+                    "level": 0
+                  },
+                  "children": [
+                    "string"
+                  ]
+                },
+                "address": "string",
+                "avatar": {
+                  "id": 0,
+                  "userId": 0,
+                  "imageId": 0,
+                  "image": {
+                    "id": 0,
+                    "url": "string",
+                    "fileName": "string",
+                    "length": 0,
+                    "type": 0,
+                    "userId": 0,
+                    "clientId": 0
+                  },
+                  "isMain": 0
+                },
+                "contact": {
+                  "id": 0,
+                  "userId": 0,
+                  "name": "string",
+                  "key": "string",
+                  "value": "string",
+                  "deepLinkKey": "string",
+                  "deepLink": "string",
+                  "uriLink": "string"
+                },
+                "avatars": [
+                  {
+                    "id": 0,
+                    "userId": 0,
+                    "imageId": 0,
+                    "image": {
+                      "id": 0,
+                      "url": "string",
+                      "fileName": "string",
+                      "length": 0,
+                      "type": 0,
+                      "userId": 0,
+                      "clientId": 0
+                    },
+                    "isMain": 0
+                  }
+                ],
+                "contacts": [
+                  {
+                    "id": 0,
+                    "userId": 0,
+                    "name": "string",
+                    "key": "string",
+                    "value": "string",
+                    "deepLinkKey": "string",
+                    "deepLink": "string",
+                    "uriLink": "string"
+                  }
+                ],
+                "roles": [
+                  {
+                    "id": 0,
+                    "userId": 0,
+                    "user": "string",
+                    "roleId": 0,
+                    "role": {
+                      "id": 0,
+                      "name": "string",
+                      "description": "string",
+                      "colorHex": "string",
+                      "parentRoleId": 0,
+                      "parentRole": "string",
+                      "childRoles": [
+                        "string"
+                      ],
+                      "users": [
+                        "string"
+                      ],
+                      "permissions": [
+                        {
+                          "id": 0,
+                          "name": "string",
+                          "key": "string"
+                        }
+                      ]
+                    },
+                    "dateCreated": "2026-05-19T05:27:54.947Z"
+                  }
+                ],
+                "configuration": {
+                  "allowStoragePoints": [
+                    {
+                      "storagePointId": 0,
+                      "isMain": true
+                    }
+                  ],
+                  "serviceIds": [
+                    0
+                  ],
+                  "allowPrinterIds": [
+                    0
+                  ]
+                }
+              },
+              "createdByClientId": 0,
+              "createdByClient": {
+                "id": 0,
+                "firstName": "string",
+                "middleName": "string",
+                "lastName": "string",
+                "name": "string",
+                "nameShort": "string",
+                "nameFallback": "string",
+                "color": "string",
+                "email": "string",
+                "phoneNumber": "string",
+                "isEmailConfirmed": true,
+                "isPhoneNumberConfirmed": true,
+                "password": "string",
+                "timeZoneFromUtc": 0,
+                "typeId": 0,
+                "type": {
+                  "id": 0,
+                  "key": "string",
+                  "name": "string"
+                },
+                "locationId": 0,
+                "location": {
+                  "id": 0,
+                  "name": "string",
+                  "latitude": 0,
+                  "longitude": 0,
+                  "parentId": 0,
+                  "parent": "string",
+                  "structureId": 0,
+                  "structure": {
+                    "id": 0,
+                    "name": "string",
+                    "key": "string",
+                    "level": 0
+                  },
+                  "children": [
+                    "string"
+                  ]
+                },
+                "pickupPointId": 0,
+                "pickupPoint": {
+                  "name": "string",
+                  "address": "string",
+                  "locationId": 0,
+                  "location": {
+                    "name": "string",
+                    "latitude": 0,
+                    "longitude": 0,
+                    "parentId": 0,
+                    "parent": "string",
+                    "structureId": 0,
+                    "structure": {
+                      "key": "string",
+                      "level": 0,
+                      "translations": [
+                        {
+                          "name": "string",
+                          "baseEntityId": 0,
+                          "cultureKey": "string",
+                          "id": 0,
+                          "events": [
+                            {
+                              "runsAt": 0
+                            }
+                          ],
+                          "actionType": 0
+                        }
+                      ],
+                      "content": {
+                        "name": "string",
+                        "baseEntityId": 0,
+                        "cultureKey": "string",
+                        "id": 0,
+                        "events": [
+                          {
+                            "runsAt": 0
+                          }
+                        ],
+                        "actionType": 0
+                      },
+                      "id": 0,
+                      "events": [
+                        {
+                          "runsAt": 0
+                        }
+                      ],
+                      "actionType": 0
+                    },
+                    "children": [
+                      "string"
+                    ],
+                    "dateUpdated": "2026-05-19T05:27:54.947Z",
+                    "isDeleted": true,
+                    "dateDeletedAt": "2026-05-19T05:27:54.947Z",
+                    "dateCreated": "2026-05-19T05:27:54.947Z",
+                    "id": 0,
+                    "events": [
+                      {
+                        "runsAt": 0
+                      }
+                    ],
+                    "actionType": 0
+                  },
+                  "mapNameLocation": "string",
+                  "level": 0,
+                  "typeId": 0,
+                  "priceList": "string",
+                  "partnerPriceList": "string",
+                  "type": {
+                    "key": "string",
+                    "translations": [
+                      {
+                        "name": "string",
+                        "baseEntityId": 0,
+                        "cultureKey": "string",
+                        "id": 0,
+                        "events": [
+                          {
+                            "runsAt": 0
+                          }
+                        ],
+                        "actionType": 0
+                      }
+                    ],
+                    "content": {
+                      "name": "string",
+                      "baseEntityId": 0,
+                      "cultureKey": "string",
+                      "id": 0,
+                      "events": [
+                        {
+                          "runsAt": 0
+                        }
+                      ],
+                      "actionType": 0
+                    },
+                    "id": 0,
+                    "events": [
+                      {
+                        "runsAt": 0
+                      }
+                    ],
+                    "actionType": 0
+                  },
+                  "latitude": 90,
+                  "longitude": 180,
+                  "timeStartWork": "string",
+                  "timeEndWork": "string",
+                  "key": "string",
+                  "phoneNumber": "string",
+                  "dateUpdated": "2026-05-19T05:27:54.947Z",
+                  "isDeleted": true,
+                  "dateDeletedAt": "2026-05-19T05:27:54.947Z",
+                  "dateCreated": "2026-05-19T05:27:54.947Z",
+                  "id": 0,
+                  "events": [
+                    {
+                      "runsAt": 0
+                    }
+                  ],
+                  "actionType": 0
+                },
+                "avatar": {
+                  "id": 0,
+                  "userId": 0,
+                  "imageId": 0,
+                  "image": {
+                    "id": 0,
+                    "url": "string",
+                    "fileName": "string",
+                    "length": 0,
+                    "type": 0,
+                    "userId": 0,
+                    "clientId": 0
+                  }
+                },
+                "contact": {
+                  "id": 0,
+                  "name": "string",
+                  "key": "string",
+                  "value": "string",
+                  "deepLinkKey": "string",
+                  "deepLink": "string",
+                  "uriLink": "string"
+                },
+                "currentCultureKey": "string",
+                "dateLastOnline": "2026-05-19T05:27:54.947Z",
+                "userCode": "string"
+              },
+              "deletedByUserId": 0,
+              "deletedByUser": {
+                "id": 0,
+                "firstName": "string",
+                "middleName": "string",
+                "lastName": "string",
+                "name": "string",
+                "nameShort": "string",
+                "nameFallback": "string",
+                "color": "string",
+                "phoneNumber": "string",
+                "email": "string",
+                "isEmailConfirmed": true,
+                "isPhoneNumberConfirmed": true,
+                "isTwoFactorEnabled": true,
+                "isPasswordConfirmed": true,
+                "password": "string",
+                "timeZoneFromUtc": 0,
+                "locationId": 0,
+                "location": {
+                  "id": 0,
+                  "name": "string",
+                  "latitude": 0,
+                  "longitude": 0,
+                  "parentId": 0,
+                  "parent": "string",
+                  "structureId": 0,
+                  "structure": {
+                    "id": 0,
+                    "name": "string",
+                    "key": "string",
+                    "level": 0
+                  },
+                  "children": [
+                    "string"
+                  ]
+                },
+                "address": "string",
+                "avatar": {
+                  "id": 0,
+                  "userId": 0,
+                  "imageId": 0,
+                  "image": {
+                    "id": 0,
+                    "url": "string",
+                    "fileName": "string",
+                    "length": 0,
+                    "type": 0,
+                    "userId": 0,
+                    "clientId": 0
+                  },
+                  "isMain": 0
+                },
+                "contact": {
+                  "id": 0,
+                  "userId": 0,
+                  "name": "string",
+                  "key": "string",
+                  "value": "string",
+                  "deepLinkKey": "string",
+                  "deepLink": "string",
+                  "uriLink": "string"
+                },
+                "avatars": [
+                  {
+                    "id": 0,
+                    "userId": 0,
+                    "imageId": 0,
+                    "image": {
+                      "id": 0,
+                      "url": "string",
+                      "fileName": "string",
+                      "length": 0,
+                      "type": 0,
+                      "userId": 0,
+                      "clientId": 0
+                    },
+                    "isMain": 0
+                  }
+                ],
+                "contacts": [
+                  {
+                    "id": 0,
+                    "userId": 0,
+                    "name": "string",
+                    "key": "string",
+                    "value": "string",
+                    "deepLinkKey": "string",
+                    "deepLink": "string",
+                    "uriLink": "string"
+                  }
+                ],
+                "roles": [
+                  {
+                    "id": 0,
+                    "userId": 0,
+                    "user": "string",
+                    "roleId": 0,
+                    "role": {
+                      "id": 0,
+                      "name": "string",
+                      "description": "string",
+                      "colorHex": "string",
+                      "parentRoleId": 0,
+                      "parentRole": "string",
+                      "childRoles": [
+                        "string"
+                      ],
+                      "users": [
+                        "string"
+                      ],
+                      "permissions": [
+                        {
+                          "id": 0,
+                          "name": "string",
+                          "key": "string"
+                        }
+                      ]
+                    },
+                    "dateCreated": "2026-05-19T05:27:54.947Z"
+                  }
+                ],
+                "configuration": {
+                  "allowStoragePoints": [
+                    {
+                      "storagePointId": 0,
+                      "isMain": true
+                    }
+                  ],
+                  "serviceIds": [
+                    0
+                  ],
+                  "allowPrinterIds": [
+                    0
+                  ]
+                }
+              },
+              "deletedByClientId": 0,
+              "deletedByClient": {
+                "id": 0,
+                "firstName": "string",
+                "middleName": "string",
+                "lastName": "string",
+                "name": "string",
+                "nameShort": "string",
+                "nameFallback": "string",
+                "color": "string",
+                "email": "string",
+                "phoneNumber": "string",
+                "isEmailConfirmed": true,
+                "isPhoneNumberConfirmed": true,
+                "password": "string",
+                "timeZoneFromUtc": 0,
+                "typeId": 0,
+                "type": {
+                  "id": 0,
+                  "key": "string",
+                  "name": "string"
+                },
+                "locationId": 0,
+                "location": {
+                  "id": 0,
+                  "name": "string",
+                  "latitude": 0,
+                  "longitude": 0,
+                  "parentId": 0,
+                  "parent": "string",
+                  "structureId": 0,
+                  "structure": {
+                    "id": 0,
+                    "name": "string",
+                    "key": "string",
+                    "level": 0
+                  },
+                  "children": [
+                    "string"
+                  ]
+                },
+                "pickupPointId": 0,
+                "pickupPoint": {
+                  "name": "string",
+                  "address": "string",
+                  "locationId": 0,
+                  "location": {
+                    "name": "string",
+                    "latitude": 0,
+                    "longitude": 0,
+                    "parentId": 0,
+                    "parent": "string",
+                    "structureId": 0,
+                    "structure": {
+                      "key": "string",
+                      "level": 0,
+                      "translations": [
+                        {
+                          "name": "string",
+                          "baseEntityId": 0,
+                          "cultureKey": "string",
+                          "id": 0,
+                          "events": [
+                            {
+                              "runsAt": 0
+                            }
+                          ],
+                          "actionType": 0
+                        }
+                      ],
+                      "content": {
+                        "name": "string",
+                        "baseEntityId": 0,
+                        "cultureKey": "string",
+                        "id": 0,
+                        "events": [
+                          {
+                            "runsAt": 0
+                          }
+                        ],
+                        "actionType": 0
+                      },
+                      "id": 0,
+                      "events": [
+                        {
+                          "runsAt": 0
+                        }
+                      ],
+                      "actionType": 0
+                    },
+                    "children": [
+                      "string"
+                    ],
+                    "dateUpdated": "2026-05-19T05:27:54.947Z",
+                    "isDeleted": true,
+                    "dateDeletedAt": "2026-05-19T05:27:54.947Z",
+                    "dateCreated": "2026-05-19T05:27:54.947Z",
+                    "id": 0,
+                    "events": [
+                      {
+                        "runsAt": 0
+                      }
+                    ],
+                    "actionType": 0
+                  },
+                  "mapNameLocation": "string",
+                  "level": 0,
+                  "typeId": 0,
+                  "priceList": "string",
+                  "partnerPriceList": "string",
+                  "type": {
+                    "key": "string",
+                    "translations": [
+                      {
+                        "name": "string",
+                        "baseEntityId": 0,
+                        "cultureKey": "string",
+                        "id": 0,
+                        "events": [
+                          {
+                            "runsAt": 0
+                          }
+                        ],
+                        "actionType": 0
+                      }
+                    ],
+                    "content": {
+                      "name": "string",
+                      "baseEntityId": 0,
+                      "cultureKey": "string",
+                      "id": 0,
+                      "events": [
+                        {
+                          "runsAt": 0
+                        }
+                      ],
+                      "actionType": 0
+                    },
+                    "id": 0,
+                    "events": [
+                      {
+                        "runsAt": 0
+                      }
+                    ],
+                    "actionType": 0
+                  },
+                  "latitude": 90,
+                  "longitude": 180,
+                  "timeStartWork": "string",
+                  "timeEndWork": "string",
+                  "key": "string",
+                  "phoneNumber": "string",
+                  "dateUpdated": "2026-05-19T05:27:54.948Z",
+                  "isDeleted": true,
+                  "dateDeletedAt": "2026-05-19T05:27:54.948Z",
+                  "dateCreated": "2026-05-19T05:27:54.948Z",
+                  "id": 0,
+                  "events": [
+                    {
+                      "runsAt": 0
+                    }
+                  ],
+                  "actionType": 0
+                },
+                "avatar": {
+                  "id": 0,
+                  "userId": 0,
+                  "imageId": 0,
+                  "image": {
+                    "id": 0,
+                    "url": "string",
+                    "fileName": "string",
+                    "length": 0,
+                    "type": 0,
+                    "userId": 0,
+                    "clientId": 0
+                  }
+                },
+                "contact": {
+                  "id": 0,
+                  "name": "string",
+                  "key": "string",
+                  "value": "string",
+                  "deepLinkKey": "string",
+                  "deepLink": "string",
+                  "uriLink": "string"
+                },
+                "currentCultureKey": "string",
+                "dateLastOnline": "2026-05-19T05:27:54.948Z",
+                "userCode": "string"
+              }
+            }
+          }
+        ],
+        "dateCreated": "2026-05-19T05:27:54.948Z"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

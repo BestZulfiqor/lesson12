@@ -1,0 +1,61 @@
+info:
+  name: autocomplate
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Bonus/autocomplete"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+    - name: PageSize
+      value: "20"
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: Amount
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: Id
+      type: query
+      disabled: true
+    - name: Order
+      value: desc
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: asc
+      type: query
+      disabled: true
+    - name: Id
+      value: "0"
+      type: query
+      disabled: true
+    - name: ClientId
+      value: "123"
+      type: query
+      disabled: true
+    - name: BonusTypeId
+      value: "2"
+      type: query
+      disabled: true
+    - name: Amount
+      value: "150.50"
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

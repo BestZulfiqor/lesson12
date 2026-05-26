@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/ClientAddress"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "clientId": 1,
+        "address": "Тарафои хона",
+        "locationId": 1,
+        "isDefault": true,
+        "type": "home"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

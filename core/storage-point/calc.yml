@@ -1,0 +1,72 @@
+info:
+  name: calc
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: https://api.farmoish.tj/api/v1/DeliveryProduct/calc
+  body:
+    type: json
+    data: |-
+      // {
+      //   "pickupPointId": 10,  
+      //   "kg": 30.00,
+      //   "cubeA": 780,
+      //   "cubeB": 470,
+      //   "cubeC": 410
+      // }
+
+      {
+        "typeId": 1,
+        "clientId": 36775,
+        "discount": 0,
+        "cardId": 0,
+        "pickupPointId": 10,
+        "deliveryProductProducts": [
+          {
+            "productId": 4161016,
+            "weight": 10,
+            "aSide": 200,
+            "bSide": 200,
+            "cSide": 299
+          },
+          {
+            "productId": 4160050,
+            "weight": 10,
+            "aSide": 20,
+            "bSide": 20,
+            "cSide": 20
+          },
+          {
+            "productId": 4157305,
+            "weight": 20,
+            "aSide": 22,
+            "bSide": 2200,
+            "cSide": 220
+          },
+          {
+            "productId": 4157304,
+            "weight": 20,
+            "aSide": 200,
+            "bSide": 10,
+            "cSide": 20
+          },
+          {
+            "productId": 2043225,
+            "weight": 0,
+            "aSide": 0,
+            "bSide": 0,
+            "cSide": 0
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

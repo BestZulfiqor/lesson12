@@ -1,0 +1,31 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/EmployeePurchaseLimit/1"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,  
+        "positionId": 2,
+        "year": 0,
+        "maxAmount": 0,
+        "currency": "string",
+        "description": "string"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

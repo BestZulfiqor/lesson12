@@ -1,0 +1,29 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: https://api.farmoish.tj/dev/api/v1/EmployeeAdvance
+  body:
+    type: json
+    data: |-
+      {
+        "employeeId": 1,
+        "amount": 299,
+        "currency": "TJS",
+        "advanceDate": "2026-01-13T00:00:00Z",
+        "description": "string",
+        "isRepaid": true,
+        "repaidDate": "2026-01-13T00:00:00Z"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

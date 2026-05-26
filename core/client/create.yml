@@ -1,0 +1,32 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Client"
+  body:
+    type: json
+    data: |-
+      {
+        "firstName": "Latifzoda",
+        "middleName": "",
+        "lastName": "Isroil",
+        "email": "",
+        "phoneNumber": "992919334479",
+        "password": "",
+        "timeZoneFromUtc": 5,
+        "locationId": null,
+        "pickupPointId": 10,
+        "currentCultureKey": "ru"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

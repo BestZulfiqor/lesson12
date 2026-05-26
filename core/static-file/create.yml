@@ -1,0 +1,33 @@
+info:
+  name: create
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/StaticFile/range?type=image"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: type
+      value: image
+      type: query
+  body:
+    type: multipart-form
+    data:
+      - name: files
+        type: file
+        value:
+          - /home/dilboz/Downloads/image_1.png
+          - /home/dilboz/Downloads/image_2.png
+          - /home/dilboz/Downloads/image_3.png
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

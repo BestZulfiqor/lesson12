@@ -1,0 +1,36 @@
+info:
+  name: reflash-token
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authentication/user/refresh-token"
+  headers:
+    - name: culture
+      value: ru
+  body:
+    type: json
+    data: |-
+      {
+        "id": {{userRefreshTokenId}},
+        "token": "{{userRefreshToken}}",
+        "userId": {{userRefreshTokenIUserId}}
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        const responseBody = res.getBody();
+        bru.setEnvVar('accessToken', responseBody.tokenAccess);
+        bru.setEnvVar('userRefreshToken', responseBody.userRefreshToken.token);
+        bru.setEnvVar('userRefreshTokenId', responseBody.userRefreshToken.id);
+        bru.setEnvVar('userRefreshTokenIUserId', responseBody.userRefreshToken.userId);
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

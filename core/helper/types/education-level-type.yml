@@ -1,0 +1,20 @@
+info:
+  name: education-level-type
+  type: http
+  seq: 10
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Helper/education-level-type"
+  headers:
+    - name: accept
+      value: text/plain
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

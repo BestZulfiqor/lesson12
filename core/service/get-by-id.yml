@@ -1,0 +1,25 @@
+info:
+  name: get-by-id
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Service/3"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: ServiceTypeId
+      value: "1"
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

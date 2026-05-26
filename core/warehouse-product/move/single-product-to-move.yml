@@ -1,0 +1,24 @@
+info:
+  name: single-product-to-move
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/single-product-to-move/709?toStoragePointId=20"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: toStoragePointId
+      value: "20"
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,20 @@
+info:
+  name: by-id
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/ClientAddress/36962"
+  headers:
+    - name: x-api-key
+      value: l+P/yMB4DcfXZF13YHyuY8xi2fbea7mNQisVvOssAJ6E97OT0PloCN1PVZUfTj0q
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

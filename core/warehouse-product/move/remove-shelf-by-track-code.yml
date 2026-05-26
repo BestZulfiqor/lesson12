@@ -1,0 +1,28 @@
+info:
+  name: remove-shelf-by-track-code
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/remove-shelf-by-track-code"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "trackCode": "YT8847725740397"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

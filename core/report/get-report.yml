@@ -1,0 +1,50 @@
+info:
+  name: get-report
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/v1/Report/summary?StartDate=2026-04-01T00:00:00.000Z&EndDate=2026-04-16T23:59:59.999Z&PeriodType=lastweek"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: orderby
+      value: id
+      type: query
+      disabled: true
+    - name: order
+      value: ""
+      type: query
+      disabled: true
+    - name: StartDate
+      value: 2026-03-04
+      type: query
+      disabled: true
+    - name: EndDate
+      value: 2026-03-25
+      type: query
+      disabled: true
+    - name: PeriodType
+      value: custom
+      type: query
+      disabled: true
+    - name: StartDate
+      value: 2026-04-01T00:00:00.000Z
+      type: query
+    - name: EndDate
+      value: 2026-04-16T23:59:59.999Z
+      type: query
+    - name: PeriodType
+      value: lastweek
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

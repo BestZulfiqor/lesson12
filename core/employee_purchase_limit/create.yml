@@ -1,0 +1,27 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/EmployeePurchaseLimit"
+  body:
+    type: json
+    data: |-
+      {
+        "positionId": 5,
+        "year": 2024,
+        "maxAmount": 2200,
+        "currency": "tjs",
+        "description": "dada"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

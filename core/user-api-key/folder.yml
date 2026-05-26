@@ -1,0 +1,7 @@
+info:
+  name: user-api-key
+  type: folder
+  seq: 51
+
+request:
+  auth: inherit

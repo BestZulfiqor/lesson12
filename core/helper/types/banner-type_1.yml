@@ -1,0 +1,20 @@
+info:
+  name: banner-type_1
+  type: http
+  seq: 12
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Helper/banner-type"
+  headers:
+    - name: accept
+      value: text/plain
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,34 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/EmployeePurchaseRequest"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "employeeId": 1,
+        "requestDate": "2026-01-13T08:05:46.553Z",
+        "description": "string",
+        "amount": 100,
+        "currency": "string",
+        "statusId": 1,
+        "approvalComment": "11"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

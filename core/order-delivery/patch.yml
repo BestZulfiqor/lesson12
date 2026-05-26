@@ -1,0 +1,27 @@
+info:
+  name: patch
+  type: http
+  seq: 5
+
+http:
+  method: PATCH
+  url: "{{baseUrl}}/api/v1/OrderDelivery/1"
+  body:
+    type: json
+    data: |-
+      [
+          { 
+              "op": "replace",
+              "path": "/statusId",
+              "value": 6 
+          }
+      ]
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

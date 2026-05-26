@@ -1,0 +1,28 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/PaymentMethod/1"
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "name": "string",
+        "description": "string",
+        "hexColor": "string",
+        "imageId": 0,
+        "typeId": 1
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

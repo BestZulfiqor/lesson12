@@ -1,0 +1,28 @@
+info:
+  name: delete-by-ids
+  type: http
+  seq: 7
+
+http:
+  method: DELETE
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/delete-by-ids"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "ids": [
+          0
+        ]
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,40 @@
+info:
+  name: get-page
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Product?ClientId=27996&ProductStatusTypeId=1&PickUpPointId=2"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: trackNumber
+      value: DILBOZTest
+      type: query
+      disabled: true
+    - name: trackNumbers
+      value: 9859749139489 78782277421569
+      type: query
+      disabled: true
+    - name: IsAnonymous
+      value: "true"
+      type: query
+      disabled: true
+    - name: ClientId
+      value: "27996"
+      type: query
+    - name: ProductStatusTypeId
+      value: "1"
+      type: query
+    - name: PickUpPointId
+      value: "2"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

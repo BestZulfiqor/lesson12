@@ -1,0 +1,34 @@
+info:
+  name: move
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/move"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "toStoragePointId": 11,
+        "totalWeight": 0,
+        "totalCube": 0,
+        "shippingCost": 0,
+        "packageIds": [
+          2198
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

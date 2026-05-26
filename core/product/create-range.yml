@@ -1,0 +1,35 @@
+info:
+  name: create-range
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Product/range"
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6IjMiLCJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy93cy8yMDA1LzA1L2lkZW50aXR5L2NsYWltcy9sb2NhbGl0eSI6InJ1IiwiUGxhdGZvcm1Db250ZXh0Ijoid2ViIiwibmJmIjoxNzY0NTkzODg1LCJleHAiOjE3NjQ2ODAyODUsImlhdCI6MTc2NDU5Mzg4NX0.9z5YQxrGyQ3SkbA3NFm2WmWi4iS_xDYniPHCZwxoyEw
+  body:
+    type: json
+    data: |-
+      [
+          {
+              "clientId": 31170,
+              "trackNumber": "Track-0032223333342"
+          },
+          {
+              "clientId": 31170,
+              "trackNumber": "Track-0032233233"
+          }
+      ]
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,32 @@
+info:
+  name: login-email-or-phone
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authentication/user/login/email-or-phone"
+  body:
+    type: json
+    data: |-
+      {
+        "emailOrPhone": "ibrohim@farmoish.tj",
+        "password": "ibrohimjonm"
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        const responseBody = res.getBody();
+        bru.setEnvVar('accessToken', responseBody.tokenAccess);
+        bru.setEnvVar('userRefreshToken', responseBody.userRefreshToken.token);
+        bru.setEnvVar('userRefreshTokenId', responseBody.userRefreshToken.id);
+        bru.setEnvVar('userRefreshTokenIUserId', responseBody.userRefreshToken.userId);
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

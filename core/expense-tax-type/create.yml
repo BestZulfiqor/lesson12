@@ -1,0 +1,25 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/ExpenseTaxType"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "За прибл на меця",
+        "description": "авы",
+        "taxRate": 12
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

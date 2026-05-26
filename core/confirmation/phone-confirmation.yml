@@ -1,0 +1,24 @@
+info:
+  name: phone-confirmation
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/client/confirmation/phone"
+  headers:
+    - name: culture
+      value: tj
+  body:
+    type: json
+    data: |-
+      {
+        "phoneNumber": "502091199"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,20 @@
+info:
+  name: card-type
+  type: http
+  seq: 20
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Helper/card-types"
+  headers:
+    - name: accept
+      value: text/plain
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

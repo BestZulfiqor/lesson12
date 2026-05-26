@@ -1,0 +1,51 @@
+info:
+  name: report-per-branch
+  type: http
+  seq: 9
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Report/branch/export/pdf/per-branch?PeriodType=day&timezoneOffsetMinutes=300"
+  headers:
+    - name: accept
+      value: "*/*"
+  params:
+    - name: UserId
+      value: "1"
+      type: query
+      disabled: true
+    - name: Id
+      value: "1"
+      type: query
+      disabled: true
+    - name: TypeId
+      value: "1"
+      type: query
+      disabled: true
+    - name: StoragePointIds
+      value: "1"
+      type: query
+      disabled: true
+    - name: StartDate
+      value: "1"
+      type: query
+      disabled: true
+    - name: EndDate
+      value: "1"
+      type: query
+      disabled: true
+    - name: PeriodType
+      value: day
+      type: query
+    - name: timezoneOffsetMinutes
+      value: "300"
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

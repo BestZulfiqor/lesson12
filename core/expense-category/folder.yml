@@ -1,0 +1,7 @@
+info:
+  name: expense-category
+  type: folder
+  seq: 27
+
+request:
+  auth: inherit

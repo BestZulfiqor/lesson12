@@ -1,0 +1,27 @@
+info:
+  name: send-from-bot-f
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: http://127.0.0.1:5113/api/Notification/send
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "phoneNumber": "992205221144",
+        "message": "Salom"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

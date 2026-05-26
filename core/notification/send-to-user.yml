@@ -1,0 +1,54 @@
+info:
+  name: send-to-user
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Notification/send-to-user"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "userIds": [
+          1
+        ],
+        "platformTypes": [
+          0 //- Web
+          //1  // - Mobile
+          // 2 - Email
+          // 3 - TelegramBot
+          //4 // - PhoneNumber
+        ],
+        "name": "Ожидания",
+        "description": "Мы получили от ваз новая заказ, полжалуста ждите мы проеверем сообшим"
+      //   "type": 5,
+      //   "data": {
+      //     "order_id": "456",
+      //     "order_track_number": "ORD-2024-001",
+      //     "status_id": "1",
+      //     "type_id": "1",
+      //     "total_cost": "1500.00",
+      //     "shipping_cost": "200.00",
+      //     "discount": "50.00",
+      //     "total_weight": "5.5",
+      //     "total_cube": "0.5",
+      //     "client_address_id": "789",
+      //     "estimated_delivery_date": "2024-12-25T10:00:00Z",
+      //     "products": "[{\"productId\":101,\"productTrackNumber\":\"TRK-001\"},{\"productId\":102,\"productTrackNumber\":\"TRK-002\"}]"
+      //   }
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

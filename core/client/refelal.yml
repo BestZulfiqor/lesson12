@@ -1,0 +1,23 @@
+info:
+  name: refelal
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Client/refer"
+  body:
+    type: json
+    data: |-
+      {
+        "referralCode": "2"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

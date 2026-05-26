@@ -1,0 +1,62 @@
+info:
+  name: page
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/EmployeeAttendance"
+  params:
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+    - name: PageSize
+      value: "20"
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: Date
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: EmployeeId
+      type: query
+      disabled: true
+    - name: Order
+      value: desc
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: asc
+      type: query
+      disabled: true
+    - name: Id
+      value: "0"
+      type: query
+      disabled: true
+    - name: EmployeeId
+      value: "15"
+      type: query
+      disabled: true
+    - name: DateFrom
+      value: 2024-01-01T00:00:00
+      type: query
+      disabled: true
+    - name: DateTo
+      value: 2024-12-31T23:59:59
+      type: query
+      disabled: true
+    - name: AttendanceStatusId
+      value: "2"
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

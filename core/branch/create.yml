@@ -1,0 +1,33 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Branch"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Галаной оффис",
+        "description": "Осиси ассоси",
+        "address": "ш. Душанбе ру ба руи хамуча",
+        "locationId": 8,
+        "phone": "987000574",
+        "email": "dilboz@gmail.com"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,32 @@
+info:
+  name: update
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/Client/37417"
+  body:
+    type: json
+    data: |-
+      {
+        "id": 15115,
+        "firstName": "",
+        "middleName": "Ahtamjon",
+        "lastName": "Dilboz",
+        "phoneNumber": "992987000574",
+        "password": "dilboz",
+        "timeZoneFromUtc": 5,
+        "locationId": 3,
+        "pickupPointId": 4,
+        "currentCultureKey": "ru"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

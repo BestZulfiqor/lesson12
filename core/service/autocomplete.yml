@@ -1,0 +1,40 @@
+info:
+  name: autocomplete
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{baseUrl}}api/v1/Service/autocomplete?Page=1&PageSize=1&OrderBy=1&ThenOrderBy=1&Order=1&ThenOrder=1&ServiceTypeId=1"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: Page
+      value: "1"
+      type: query
+    - name: PageSize
+      value: "1"
+      type: query
+    - name: OrderBy
+      value: "1"
+      type: query
+    - name: ThenOrderBy
+      value: "1"
+      type: query
+    - name: Order
+      value: "1"
+      type: query
+    - name: ThenOrder
+      value: "1"
+      type: query
+    - name: ServiceTypeId
+      value: "1"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

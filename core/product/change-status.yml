@@ -1,0 +1,41 @@
+info:
+  name: change-status
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Product/change-status"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "fromDate": "2026-01-29T00:00:00.000Z",
+        "toDate": "2026-02-22T00:00:00.000Z",
+        "fromStatusId": 5,
+        "toStatusId": 6
+        //"storagePointId": 0,
+        //"quantity": 0,
+        //"totalWeight": 0,
+        //"totalCube": 0,
+        //"placesCount": 0,
+        //"shippingCost": 0,
+        ///"totalCost": 0,
+        //"discount": 0,
+        //"notes": "string",
+        //"additionalData": "string"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,38 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/Position/4"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6IjEiLCJpZGVudGl0eV90eXBlIjoidXNlciIsIm5iZiI6MTc2NjMxNjg4MCwiZXhwIjoxNzY2NDAzMjgwLCJpYXQiOjE3NjYzMTY4ODB9.Npe3cKSKC-9CGxbFu4jQQpmmXIllFyrhLNy-tw40qug
+  body:
+    type: json
+    data: |-
+      {
+        "id": 4,
+        "name": "Барномасози калони дарчаи 1",
+        "description": "string",
+        "baseSalary": 3660,
+        "departments": [
+          {
+            "departmentId": 4
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

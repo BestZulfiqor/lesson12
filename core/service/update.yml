@@ -1,0 +1,47 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/Service/1?ServiceTypeId=1"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  params:
+    - name: ServiceTypeId
+      value: "1"
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "id" : 1,
+        "name": "Bugalter",
+        "description": "Emplorr",
+        "serviceTypeId": 1,
+        "serviceMenus": [
+          {
+            "serviceTypeId": 1,
+            "menuTypeId": 1,
+            "order": 1
+          },
+          {
+            "serviceTypeId": 1,
+            "menuTypeId": 2,
+            "order": 2
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

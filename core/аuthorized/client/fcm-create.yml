@@ -1,0 +1,24 @@
+info:
+  name: fcm-create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authorized/client/fcm-token"
+  body:
+    type: json
+    data: |-
+      {
+        "token": "ehstfR7kQii4IYn1-rrZD8:APA91bGlBuni91CSI4Of0EpiADPJH7MQ7ObwH3OOgFM9nGtxEgFL2HAgk6WpajiNjJJ9mk2ElljrfvvIns_jk0ZL-Je_2T65TLlgwrSANtjVp14y-Uc2BwY",
+        "refreshTokenId": {{clientRefreshTokenId}}
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

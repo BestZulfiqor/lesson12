@@ -1,0 +1,39 @@
+info:
+  name: update
+  type: http
+  seq: 6
+
+http:
+  method: PUT
+  url: http://localhost:5057/api/v1/StoragePoint/1
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "name": "string",
+        "address": "string",
+        "locationId": 0,
+        "mapNameLocation": "string",
+        "typeId": 0,
+        "level": 0,
+        "priceList": "string",
+        "latitude": 0,
+        "longitude": 0,
+        "timeStartWork": "string",
+        "timeEndWork": "string",
+        "phoneNumber": "string"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

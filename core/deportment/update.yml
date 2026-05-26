@@ -1,0 +1,32 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/Department/2"
+  body:
+    type: json
+    data: |-
+      {
+        "id": 2,
+        "name": "Ти",
+        "description": "тии",
+        "phone": "987000574",
+        "email": "dilboz@gmail.com",
+        "branches": [
+          {
+            "branchId": 7
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

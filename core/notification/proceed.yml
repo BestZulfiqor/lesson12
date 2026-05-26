@@ -1,0 +1,24 @@
+info:
+  name: proceed
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Notification/12/proceed?isRead=true"
+  headers:
+    - name: accept
+      value: "*/*"
+  params:
+    - name: isRead
+      value: "true"
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,40 @@
+info:
+  name: clients
+  type: http
+  seq: 2
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Dashboard/clients?StoragePointIds&StoragePointIds"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: StartDate
+      value: 2024-01-01T00:00:00
+      type: query
+      disabled: true
+    - name: EndDate
+      value: 2024-12-31T23:59:59
+      type: query
+      disabled: true
+    - name: PeriodType
+      value: year
+      type: query
+      description: "periodType: today, yesterday, week, lastweek, month, lastmonth, year, lastyear, custom"
+      disabled: true
+    - name: StoragePointIds
+      value: ""
+      type: query
+    - name: StoragePointIds
+      value: ""
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,20 @@
+info:
+  name: purchase-request-status
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Helper/purchase-request-status"
+  headers:
+    - name: accept
+      value: text/plain
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

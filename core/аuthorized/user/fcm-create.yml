@@ -1,0 +1,24 @@
+info:
+  name: fcm-create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authorized/user/fcm-token"
+  body:
+    type: json
+    data: |-
+      {
+        "token": "user-fcm-token",
+        "refreshTokenId": {{userRefreshTokenId}}
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,24 @@
+info:
+  name: import_1
+  type: http
+  seq: 11
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Product/import-status/bf94bddaaa774dfca97dc2a83e7aab9c"
+  body:
+    type: multipart-form
+    data:
+      - name: File
+        type: file
+        value:
+          - /home/dilboz/Desktop/new_prodc.csv
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

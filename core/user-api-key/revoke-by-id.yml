@@ -1,0 +1,18 @@
+info:
+  name: revoke-by-id
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/UserApiKey/1/revoke"
+  headers:
+    - name: accept
+      value: "*/*"
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

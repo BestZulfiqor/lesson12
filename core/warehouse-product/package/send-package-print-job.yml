@@ -1,0 +1,28 @@
+info:
+  name: send-package-print-job
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/send-package-print-job"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "packageId": 6313
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

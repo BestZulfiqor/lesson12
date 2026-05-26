@@ -1,0 +1,57 @@
+info:
+  name: create
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/DeliveryProduct"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |
+      {
+        "totalWeight": 1,
+        "totalCube": 1,
+        "shippingCost": 15,
+        "totalCost": 94,
+        "cardId": 4,
+        "discount": 0,
+        "from_delivery": "true",
+        "usd": 9.4,
+        "totalCostInUsd": 10,
+        "isBeingDelivered": false,
+        "notes": "string",
+        "clientId": 36775,
+        "pickupPointId": 1,
+        "deliveryProductProducts": [
+          {
+              "productId": 4009751,
+              "weight": 2,
+              "aSide": 1,
+              "bSide": 2,
+              "cSide": 2
+          }
+        ],
+        "deliveryProductPaymentMethods": [
+          {
+            "paymentMethodId": 2,
+            "totalCost": 100,
+            "currency": "tjs"
+          }
+        ],
+        "typeId": 1
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

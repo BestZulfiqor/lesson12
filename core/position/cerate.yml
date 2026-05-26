@@ -1,0 +1,35 @@
+info:
+  name: cerate
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Position"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Барномасози калони дарчаи 1",
+        "description": "string",
+        "baseSalary": 3660,
+        "departments": [
+          {
+            "departmentId": 4
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,41 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Banner"
+  body:
+    type: json
+    data: |-
+      {
+        "title": "Banner",
+        "description": "History",
+        "bannerTypeId": 1,
+        "images": [
+         {
+            "imageId": 148,
+            "platformContextType": "adnroid"
+          },
+          {
+            "imageId": 149,
+            "platformContextType": "adnroid"
+          },
+          {
+            "imageId": 150,
+            "platformContextType": "adnroid"
+          }
+        ],
+        "startDate": "2025-11-14 12:02:34",
+        "endDate": "2029-11-18 12:02:34"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

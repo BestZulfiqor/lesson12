@@ -1,0 +1,38 @@
+info:
+  name: update
+  type: http
+  seq: 2
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/Banner/2"
+  body:
+    type: json
+    data: |-
+      {
+        "id": 2,
+        "title": "string",
+        "description": "string",
+        "bannerTypeId": 2,
+        "images": [
+          {
+            "imageId": 4,
+            "platformContextType": "adnroid"
+          },
+          {
+            "imageId": 5,
+            "platformContextType": "adnroid"
+          }
+        ],
+        "startDate": "2025-11-18 12:12:06",
+        "endDate": "2025-11-25 12:12:06"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

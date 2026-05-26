@@ -1,0 +1,37 @@
+info:
+  name: register-by-phone
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authentication/client/register/by-phone"
+  headers:
+    - name: culture
+      value: ru
+    - name: platform_context_id
+      value: "2"
+  body:
+    type: json
+    data: |-
+      {
+          "phoneNumber": "987000574",
+          "confirmationCode": "11111"
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        const responseBody = res.getBody();
+        bru.setEnvVar('accessToken', responseBody.tokenAccess);
+        bru.setEnvVar('clientRefreshToken', responseBody.clientRefreshToken.token);
+        bru.setEnvVar('clientRefreshTokenId', responseBody.clientRefreshToken.id);
+        bru.setEnvVar('clientRefreshTokenIClientId', responseBody.clientRefreshToken.clientId);
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

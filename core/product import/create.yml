@@ -1,0 +1,24 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/ProductImport"
+  body:
+    type: multipart-form
+    data:
+      - name: File
+        type: file
+        value:
+          - /home/dilboz/Desktop/20260524193705(1).csv
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

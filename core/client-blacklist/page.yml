@@ -1,0 +1,53 @@
+info:
+  name: page
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/ClientBlacklist"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+    - name: PageSize
+      value: "20"
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: ClientId
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: ClientPhoneNumber
+      type: query
+      disabled: true
+    - name: Order
+      value: asc
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: desc
+      type: query
+      disabled: true
+    - name: ClientId
+      value: "100"
+      type: query
+      disabled: true
+    - name: ClientPhoneNumber
+      value: "992900001122"
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

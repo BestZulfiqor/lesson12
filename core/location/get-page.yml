@@ -1,0 +1,68 @@
+info:
+  name: get-page
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Location?Page=1&PageSize=1&OrderBy=1&ThenOrderBy=1&Order=1&ThenOrder=1&Id=1&Ids=1&Ids=1&Name=1&Latitude=1&Longitude=1&ParentId=1&StructureId=1&NestedLevel=1"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: Page
+      value: "1"
+      type: query
+    - name: PageSize
+      value: "1"
+      type: query
+    - name: OrderBy
+      value: "1"
+      type: query
+    - name: ThenOrderBy
+      value: "1"
+      type: query
+    - name: Order
+      value: "1"
+      type: query
+    - name: ThenOrder
+      value: "1"
+      type: query
+    - name: Id
+      value: "1"
+      type: query
+    - name: Ids
+      value: "1"
+      type: query
+    - name: Ids
+      value: "1"
+      type: query
+    - name: Name
+      value: "1"
+      type: query
+    - name: Latitude
+      value: "1"
+      type: query
+    - name: Longitude
+      value: "1"
+      type: query
+    - name: ParentId
+      value: "1"
+      type: query
+    - name: StructureId
+      value: "1"
+      type: query
+    - name: NestedLevel
+      value: "1"
+      type: query
+    - name: Ids
+      value: "1"
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

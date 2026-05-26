@@ -1,0 +1,35 @@
+info:
+  name: login-phone-confirmation
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authentication/client/login/phone-confirmation"
+  headers:
+    - name: culture
+      value: tj
+  body:
+    type: json
+    data: |-
+      {
+        "phoneNumber": "502091199",
+        "confirmationCode": "85575"
+      }
+  auth: inherit
+
+runtime:
+  scripts:
+    - type: after-response
+      code: |-
+        const responseBody = res.getBody();
+        bru.setEnvVar('accessToken', responseBody.tokenAccess);
+        bru.setEnvVar('clientRefreshToken', responseBody.clientRefreshToken.token);
+        bru.setEnvVar('clientRefreshTokenId', responseBody.clientRefreshToken.id);
+        bru.setEnvVar('clientRefreshTokenIClientId', responseBody.clientRefreshToken.clientId);
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

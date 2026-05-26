@@ -1,0 +1,64 @@
+info:
+  name: page
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Client?PhoneNumber=992987000574"
+  headers:
+    - name: x-api-key
+      value: l+P/yMB4DcfXZF13YHyuY8xi2fbea7mNQisVvOssAJ6E97OT0PloCN1PVZUfTj0q
+  params:
+    - name: Page
+      value: ""
+      type: query
+      disabled: true
+    - name: PageSize
+      value: ""
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: ""
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: ""
+      type: query
+      disabled: true
+    - name: Order
+      value: ""
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: ""
+      type: query
+      disabled: true
+    - name: FirstName
+      value: ""
+      type: query
+      disabled: true
+    - name: MiddleName
+      value: ""
+      type: query
+      disabled: true
+    - name: LastName
+      value: ""
+      type: query
+      disabled: true
+    - name: Name
+      value: ""
+      type: query
+      disabled: true
+    - name: PhoneNumber
+      value: "992987000574"
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

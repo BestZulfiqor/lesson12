@@ -1,0 +1,7 @@
+info:
+  name: product-history
+  type: folder
+  seq: 42
+
+request:
+  auth: inherit

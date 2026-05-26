@@ -1,0 +1,109 @@
+info:
+  name: update
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: https://api.farmoish.tj/api/v1/Employee/1
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "firstName": "Сафаров111",
+        "lastName": "Дилбоз",
+        "middleName": "Ахтамчонович",
+        "dateOfBirth": "2002-11-11 00:00",
+        "genderTypeId": 1,
+        "nationalityTypeId": 1,
+        "hireDate": "2023-12-19",
+        "terminationDate": "2025-12-19T10:57:38.070Z",
+        "workShiftTypeId": 1,
+        "educationLevelTypeId": 1,
+        "passport": {
+          "passportNumber": "string",
+          "passportIssuedBy": "string",
+          "passportIssueDate": "2025-12-24T10:10:01.965Z",
+          "passportExpiryDate": "2025-12-24T10:10:01.965Z",
+          "taxIdentificationNumber": "string",
+          "socialSecurityNumber": "string"
+        },
+        "skills": [
+          {
+            "skillName": "alifbo",
+            "proficiencyLevel": 5
+          }
+        ],
+        "certificates": [
+          {
+            "certificateName": "string",
+            "issueDate": "2025-12-19T10:57:38.070Z",
+            "expiryDate": "2025-12-19T10:57:38.070Z",
+            "issuedBy": "string"
+          }
+        ],
+        "user": {
+          "phoneNumber": "992987000574",
+          "email": "dilboz.safarov@alif.tj",
+          "password": "dilboz",
+          "timeZoneFromUtc": 5,
+          "locationId": 5,
+          "address": "",
+          "avatar": {
+            "imageId": 6,
+            "isMain": 1
+          },
+      "contacts": [
+          {
+            "key": "t",
+            "value": "dilboz_safarov"
+          },{
+            "key": "wa",
+            "value": "992987000574"
+          }
+        ],
+          "roles": [
+            {
+              "roleId": 3
+            }
+          ],
+          "permissions": [
+            {
+              "permissionId": 1022
+            }
+          ]
+        },
+        "branchId": 5,
+        "departmentId": 5,
+        "positionId": 2,
+        "statusId": 1,
+        "configuration": {
+          "allowStoragePoints": [
+            {
+              "storagePointId": 0,
+              "isMain": true
+            }
+          ],
+          "serviceIds": [
+            0
+          ],
+          "allowPrinterIds": [
+            0
+          ]
+        }
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

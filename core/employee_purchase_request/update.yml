@@ -1,0 +1,35 @@
+info:
+  name: update
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/EmployeePurchaseRequest/1"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "employeeId": 0,
+        "requestDate": "2026-01-13T08:05:46.553Z",
+        "description": "string",
+        "amount": 0,
+        "currency": "string",
+        "statusId": 0,
+        "approvalComment": "string"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

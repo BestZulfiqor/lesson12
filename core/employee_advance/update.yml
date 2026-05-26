@@ -1,0 +1,30 @@
+info:
+  name: update
+  type: http
+  seq: 3
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/EmployeeAdvance/1"
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,  
+        "employeeId": 1,
+        "amount": 1,
+        "currency": "string",
+        "advanceDate": "2026-01-13T07:18:59.267Z",
+        "description": "string",
+        "isRepaid": true,
+        "repaidDate": "2026-01-13T07:18:59.267Z"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,59 @@
+info:
+  name: page
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Department"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  params:
+    - name: Page
+      value: ""
+      type: query
+      disabled: true
+    - name: PageSize
+      value: ""
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: ""
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: ""
+      type: query
+      disabled: true
+    - name: Order
+      value: ""
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: ""
+      type: query
+      disabled: true
+    - name: Id
+      value: ""
+      type: query
+      disabled: true
+    - name: Name
+      value: ""
+      type: query
+      disabled: true
+    - name: BranchId
+      value: ""
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

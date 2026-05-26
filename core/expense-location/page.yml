@@ -1,0 +1,46 @@
+info:
+  name: page
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/ExpenseLocation"
+  params:
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+    - name: PageSize
+      value: "20"
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: Name
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: Key
+      type: query
+      disabled: true
+    - name: Order
+      value: asc
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: desc
+      type: query
+      disabled: true
+    - name: Name
+      value: ExampleName
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

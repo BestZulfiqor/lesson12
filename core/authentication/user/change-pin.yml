@@ -1,0 +1,24 @@
+info:
+  name: change-pin
+  type: http
+  seq: 6
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authentication/user/change-pin"
+  body:
+    type: json
+    data: |-
+      {
+        "emailOrPhone": "992987000574",
+        "currentPinCode": "1234",
+        "newPinCode": "4321",
+        "confirmPinCode": "4321"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

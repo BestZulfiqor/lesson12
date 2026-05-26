@@ -1,0 +1,29 @@
+info:
+  name: by-user-code
+  type: http
+  seq: 9
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Product/by-user-code"
+  headers:
+    - name: x-api-key
+      value: g+lg3LPcNxUsM0z3Sy3C21JOMbk2YTItc2LB7l3DeqQwP8u3vtegRpp3pZR6f576
+  body:
+    type: json
+    data: |-
+      {
+        "userCode": "FC0014231",
+        "trackingCode": "JT5469316788308",
+        "weight": 2,
+        "aSide": 2,
+        "bSide": 2,
+        "cSide": 2
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

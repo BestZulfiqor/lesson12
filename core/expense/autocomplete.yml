@@ -1,0 +1,80 @@
+info:
+  name: autocomplete
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/ExpenseAddress/autocomplete"
+  params:
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+    - name: PageSize
+      value: "20"
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: ExpenseDate
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: Amount
+      type: query
+      disabled: true
+    - name: Order
+      value: desc
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: asc
+      type: query
+      disabled: true
+    - name: ExpenseTypeId
+      value: "3"
+      type: query
+      disabled: true
+    - name: ExpenseDateFrom
+      value: 2024-01-01T00:00:00
+      type: query
+      disabled: true
+    - name: ExpenseDateTo
+      value: 2024-12-31T23:59:59
+      type: query
+      disabled: true
+    - name: MinAmount
+      value: "100.00"
+      type: query
+      disabled: true
+    - name: MaxAmount
+      value: "5000.00"
+      type: query
+      disabled: true
+    - name: FromLocationId
+      value: "1"
+      type: query
+      disabled: true
+    - name: ToLocationId
+      value: "2"
+      type: query
+      disabled: true
+    - name: AddressId
+      value: "10"
+      type: query
+      disabled: true
+    - name: CategoryId
+      value: "4"
+      type: query
+      disabled: true
+    - name: TaxTypeId
+      value: "2"
+      type: query
+      disabled: true
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

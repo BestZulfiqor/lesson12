@@ -1,0 +1,24 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/ExpenseLocation"
+  body:
+    type: json
+    data: |-
+      {
+        "name": "Иву",
+        "description": "адресс иву расхода"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

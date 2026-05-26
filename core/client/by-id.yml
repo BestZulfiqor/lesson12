@@ -1,0 +1,38 @@
+info:
+  name: by-id
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Client/37495"
+  headers:
+    - name: x-api-key
+      value: A6MgefE/knZ07inpyiGmQIrc7/QROC2ApfPOCKnTMWAmyFwdB5CmBXjGDbgcBSag
+  params:
+    - name: FirstName
+      value: ""
+      type: query
+      disabled: true
+    - name: MiddleName
+      value: ""
+      type: query
+      disabled: true
+    - name: LastName
+      value: ""
+      type: query
+      disabled: true
+    - name: Name
+      value: ""
+      type: query
+      disabled: true
+    - name: PhoneNumber
+      value: "992987000574"
+      type: query
+      disabled: true
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,33 @@
+info:
+  name: cashier-excel
+  type: http
+  seq: 5
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Report/cashier/detail/export/excel?UserId=1&StartDate=1&EndDate=1&PeriodType=1"
+  headers:
+    - name: accept
+      value: "*/*"
+  params:
+    - name: UserId
+      value: "1"
+      type: query
+    - name: StartDate
+      value: "1"
+      type: query
+    - name: EndDate
+      value: "1"
+      type: query
+    - name: PeriodType
+      value: "1"
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,38 @@
+info:
+  name: revenue
+  type: http
+  seq: 6
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Dashboard/revenue?PeriodType=year&StoragePointIds&StoragePointIds"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: StartDate
+      value: 2024-01-01T00:00:00
+      type: query
+      disabled: true
+    - name: EndDate
+      value: 2024-12-31T23:59:59
+      type: query
+      disabled: true
+    - name: PeriodType
+      value: year
+      type: query
+    - name: StoragePointIds
+      value: ""
+      type: query
+    - name: StoragePointIds
+      value: ""
+      type: query
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

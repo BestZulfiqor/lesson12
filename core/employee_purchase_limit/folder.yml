@@ -1,0 +1,7 @@
+info:
+  name: employee_purchase_limit
+  type: folder
+  seq: 22
+
+request:
+  auth: inherit

@@ -1,0 +1,44 @@
+info:
+  name: calc
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/DeliveryProduct/calc"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        //"orderDeliveryId": 0,
+        //"orderDeliveryTypeId": 0,
+        //"clientId": 0,
+        "totalWeight": 2,
+        "totalCube": 0,
+        "discount": 0,
+        //"cardId": 0,
+        "pickupPointId": 10
+      //   "deliveryProductProducts": [
+      //     {
+      //       "productId": 2,
+      //       "weight": 22,
+      //       "aSide": 0,
+      //       "bSide": 0,
+      //       "cSide": 0
+      //     }
+      //   ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

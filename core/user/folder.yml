@@ -1,0 +1,7 @@
+info:
+  name: user
+  type: folder
+  seq: 55
+
+request:
+  auth: inherit

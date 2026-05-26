@@ -1,0 +1,7 @@
+info:
+  name: feedback-terminal
+  type: folder
+  seq: 31
+
+request:
+  auth: inherit

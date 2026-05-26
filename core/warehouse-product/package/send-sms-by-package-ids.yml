@@ -1,0 +1,30 @@
+info:
+  name: send-sms-by-package-ids
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/send-sms-by-package-ids"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "packageIds": [
+          343
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

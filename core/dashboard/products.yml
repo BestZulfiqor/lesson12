@@ -1,0 +1,38 @@
+info:
+  name: products
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Dashboard/products?StartDate=2024-05-06T19:00:00&EndDate=2024-05-7T18:59:59&PeriodType=custom"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: StartDate
+      value: 2024-05-06T19:00:00
+      type: query
+    - name: EndDate
+      value: 2024-05-7T18:59:59
+      type: query
+    - name: PeriodType
+      value: custom
+      type: query
+    - name: StoragePointIds
+      value: "10"
+      type: query
+      disabled: true
+    - name: StoragePointIds
+      value: "20"
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

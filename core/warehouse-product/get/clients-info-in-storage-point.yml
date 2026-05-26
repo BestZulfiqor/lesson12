@@ -1,0 +1,51 @@
+info:
+  name: clients-info-in-storage-point
+  type: http
+  seq: 4
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/WarehouseProduct/clients-info-in-storage-point?storagePointId=10&ClientId=14672"
+  headers:
+    - name: accept
+      value: text/plain
+  params:
+    - name: storagePointId
+      value: "10"
+      type: query
+    - name: ClientId
+      value: "14672"
+      type: query
+    - name: Page
+      value: "1"
+      type: query
+      disabled: true
+    - name: PageSize
+      value: "20"
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: Id
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: ClientId
+      type: query
+      disabled: true
+    - name: Order
+      value: asc
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: desc
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,32 @@
+info:
+  name: create-pin
+  type: http
+  seq: 8
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Authentication/user/pin/by-token"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1bmlxdWVfbmFtZSI6IjE0NCIsImlkZW50aXR5X3R5cGUiOiJ1c2VyIiwibmJmIjoxNzc4NjgyODUzLCJleHAiOjE3Nzg3NjkyNTMsImlhdCI6MTc3ODY4Mjg1M30.pG8K8fxYOUGN_PMBOO7qwzLbF7ukszL4Xm-lUMC4WvA
+      disabled: true
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "newPinCode": "1111",
+        "confirmPinCode": "1111"
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

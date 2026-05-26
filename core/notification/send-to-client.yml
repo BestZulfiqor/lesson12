@@ -1,0 +1,55 @@
+info:
+  name: send-to-client
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Notification/send-to-client"
+  headers:
+    - name: accept
+      value: "*/*"
+    - name: Content-Type
+      value: application/json-patch+json
+    - name: x-api-key
+      value: dCo2R91IX3o9vo8T74Ibu7Lu+x2bz9CUg0UE7kH2AnMO1foP/XgMJEvXqm4eVQeH
+  body:
+    type: json
+    data: |-
+      {
+        "clientIds": [
+          2676
+        ],
+        "platformTypes": [
+          0, //- Web
+          1  // - Mobile
+          // 2 - Email
+          // 3 - TelegramBot
+          //4 // - PhoneNumber
+        ],
+        "name": "Ожидания",
+        "description": "Мы получили от ваз новая заказ, полжалуста ждите мы проеверем сообшим",
+        "data": {
+          "order_id": "456",
+          "order_track_number": "ORD-2024-001",
+          "status_id": "1",
+          "type_id": "1",
+          "total_cost": "1500.00",
+          "shipping_cost": "200.00",
+          "discount": "50.00",
+          "total_weight": "5.5",
+          "total_cube": "0.5",
+          "client_address_id": "789",
+          "estimated_delivery_date": "2024-12-25T10:00:00Z",
+          "products": "[{\"productId\":101,\"productTrackNumber\":\"TRK-001\"},{\"productId\":102,\"productTrackNumber\":\"TRK-002\"}]"
+        }
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

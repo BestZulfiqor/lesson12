@@ -1,0 +1,20 @@
+info:
+  name: return check
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/DeliveryProduct/1/return"
+  headers:
+    - name: accept
+      value: "*/*"
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

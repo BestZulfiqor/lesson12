@@ -1,0 +1,38 @@
+info:
+  name: update_1
+  type: http
+  seq: 7
+
+http:
+  method: PUT
+  url: "{{baseUrl}}/api/v1/FeedbackTerminal/1"
+  headers:
+    - name: accept
+      value: text/plain
+    - name: Content-Type
+      value: application/json-patch+json
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "name": "termianl-feedbask-1",
+        "description": "string",
+        "employeeAccesses": [
+          {
+            "employeeId": 1
+          },
+          {
+            "employeeId": 4
+          }
+        ]
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

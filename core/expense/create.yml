@@ -1,0 +1,31 @@
+info:
+  name: create
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Expense"
+  body:
+    type: json
+    data: |-
+      {
+        "expenseTypeId": 1,
+        "amount": 2000,
+        "expenseDate": "2025-12-27T06:52:09.104Z",
+        "description": "Это для дарога",
+        "fromLocationId": 1,
+        "toLocationId": 1,
+        "addressId": 1,
+        "categoryId": 1,
+        "taxTypeId": 1
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

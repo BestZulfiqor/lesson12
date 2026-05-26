@@ -1,0 +1,25 @@
+info:
+  name: print-shelf
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Printer/print"
+  body:
+    type: json
+    data: |-
+      {
+        "clientId": 24182,
+        "shelfId": 1369,
+        "countPage": 3
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

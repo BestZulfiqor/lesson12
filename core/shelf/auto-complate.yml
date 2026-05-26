@@ -1,0 +1,56 @@
+info:
+  name: auto-complate
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: "{{baseUrl}}/api/v1/Shelf/autocomplete?Number=1&StoragePointId=1"
+  params:
+    - name: Page
+      value: ""
+      type: query
+      disabled: true
+    - name: PageSize
+      value: ""
+      type: query
+      disabled: true
+    - name: OrderBy
+      value: ""
+      type: query
+      disabled: true
+    - name: ThenOrderBy
+      value: ""
+      type: query
+      disabled: true
+    - name: Order
+      value: ""
+      type: query
+      disabled: true
+    - name: ThenOrder
+      value: ""
+      type: query
+      disabled: true
+    - name: Group
+      value: ""
+      type: query
+      disabled: true
+    - name: Number
+      value: "1"
+      type: query
+    - name: StoragePointId
+      value: "1"
+      type: query
+    - name: IsUsing
+      value: ""
+      type: query
+      disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,28 @@
+info:
+  name: evaluate
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Employee/evaluate"
+  headers:
+    - name: api-key
+      value: M30CJKEqTUyISlaj4kCWNw
+  body:
+    type: json
+    data: |-
+      {
+        "employeeId": 2,
+        "evaluationDate": "2025-12-24T08:59:46.458Z",
+        "evaluator": "вфвф",
+        "score": 4,
+        "comments": "вфывфывыф"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,26 @@
+info:
+  name: create-range
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/Shelf/range"
+  body:
+    type: json
+    data: |-
+      {
+        "group": "A",
+        "numberFrom": 1,
+        "numberTo": 10,
+        "storagePointId": 1
+      }
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

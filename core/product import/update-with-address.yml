@@ -1,0 +1,52 @@
+info:
+  name: update-with-address
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: "{{baseUrl}}/api/v1/ProductImport/with-address"
+  headers:
+    - name: accept
+      value: "*/*"
+  body:
+    type: multipart-form
+    data:
+      - name: Files
+        type: file
+        value:
+          - /home/ibrohim/new file/20.05/1580仓库    5.16-5.17.xlsx
+        contentType: text/csv
+      - name: SendWeb
+        type: text
+        value: "true"
+        disabled: true
+      - name: SendMobile
+        type: text
+        value: "true"
+        disabled: true
+      - name: SendEmail
+        type: text
+        value: "true"
+        disabled: true
+      - name: SendTelegramBot
+        type: text
+        value: "true"
+        disabled: true
+      - name: SendPhoneNumber
+        type: text
+        value: "true"
+        disabled: true
+      - name: SendWhatsApp
+        type: text
+        value: "true"
+        disabled: true
+  auth:
+    type: bearer
+    token: "{{accessToken}}"
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
